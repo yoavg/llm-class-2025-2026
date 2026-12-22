@@ -3,7 +3,7 @@
 First edition.
 
 By Yoav Goldberg, Bar-Ilan University  
-TA: Adam Celermajer
+TA: Adam Celermajer  
 Semester B  
 For graduate students and advanced undergraduates
 
