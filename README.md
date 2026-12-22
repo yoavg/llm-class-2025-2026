@@ -1,5 +1,9 @@
 # LLM Class 2025-2026
 
+By Yoav Goldberg, Bar-Ilan University  
+Semester B  
+For graduate students and advanced undergraduates
+
 ## Lectures
 
 1. [Intro to LLMs, LMs vs LM Systems, Next-token prediction](https://github.com/yoavg/llm-class-2025-2026/blob/main/lectures/lecture1-intro.pdf)
