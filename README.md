@@ -13,7 +13,7 @@ Semester B
 2. Neural Attention and Transformers: [batching](https://github.com/yoavg/llm-class-2025-2026/blob/main/lectures/lecture2-batching.pdf), [main](https://docs.google.com/presentation/d/1MBtZNDbhapKAcU0QBTnu4ajGd39k39kwYE2NaqjRkYc/edit?usp=sharing)
 3. [Advanced Transformers (swiglu, MoE, RoPE)](https://docs.google.com/presentation/d/1i3_6EIdVhbP8nSC8dp7kYRSZUu4_-EQEjlHsfNOm8pw/edit?usp=sharing)
 4. [Pre-training: training objective and quality measurements](https://docs.google.com/presentation/d/1AvTpdx5qHv-4t0K92XMPmwxjmqWcyp5TnN9nHN0kgis/edit?usp=sharing)
-5. [Scaling Laws](https://docs.google.com/presentation/d/1sjR796ddNiF7cCX98envVA5h4wl_IOr6ulqAOWeXYcc/edit?usp=sharing)
+5. [Scaling Laws and Training-Data Scale](https://docs.google.com/presentation/d/1sjR796ddNiF7cCX98envVA5h4wl_IOr6ulqAOWeXYcc/edit?usp=sharing)
 6. [Post training 1 (basic concepts and methods)](https://docs.google.com/presentation/d/1sfv3ZJ8jeN3DjE92ZY61-BHWx53te9XZZ2wPggegGZY/edit?usp=sharing)
 7. [Adapting models, Chain-of-thought](https://docs.google.com/presentation/d/1bF41DY1Y91k4s4L3m3fjWQyvT4N2nC_h39-UEK6mzYI/edit?usp=sharing)
 8. [Post training 2 (reasoning, code)](https://docs.google.com/presentation/d/18dI7TDY6A4Fi7QugTLXU72xelvWwX0ez5UXrPy87ZhA/edit?usp=sharing)
