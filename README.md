@@ -2,7 +2,7 @@
 
 ## Lectures
 
-1. [Intro to LLMs, LMs vs LM Systems, Next-token prediction](https://drive.google.com/file/d/11Ldfj7m0cm9RxYOsIEugGCL4YCFAMlGl/view?usp=sharing)
+1. [Intro to LLMs, LMs vs LM Systems, Next-token prediction](https://github.com/yoavg/llm-class-2025-2026/blob/main/lectures/lecture1-intro.pdf)
 2. Neural Attention and Transformers: [main](https://docs.google.com/presentation/d/1MBtZNDbhapKAcU0QBTnu4ajGd39k39kwYE2NaqjRkYc/edit?usp=sharing), [batching](https://drive.google.com/file/d/1RT8QyXwPd5n325k-438DdNOsJGQp-zsX/view?usp=sharing)
 3. [Advanced Transformers (swiglu, MoE, RoPE)](https://docs.google.com/presentation/d/1i3_6EIdVhbP8nSC8dp7kYRSZUu4_-EQEjlHsfNOm8pw/edit?usp=sharing)
 4. [Pre-training: training objective and quality measurements](https://docs.google.com/presentation/d/1AvTpdx5qHv-4t0K92XMPmwxjmqWcyp5TnN9nHN0kgis/edit?usp=sharing)
