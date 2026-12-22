@@ -1,6 +1,9 @@
 # LLM Class 2025-2026
 
+First edition.
+
 By Yoav Goldberg, Bar-Ilan University  
+TA: Adam Celermajer
 Semester B  
 For graduate students and advanced undergraduates
 
